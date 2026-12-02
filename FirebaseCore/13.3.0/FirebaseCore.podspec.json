@@ -47,11 +47,11 @@
   },
   "dependencies": {
     "GoogleUtilities/Environment": [
-      ">= 8.1.3",
+      ">= 8.1.5",
       "< 9.0"
     ],
     "GoogleUtilities/Logger": [
-      ">= 8.1.3",
+      ">= 8.1.5",
       "< 9.0"
     ],
     "FirebaseCoreInternal": [
