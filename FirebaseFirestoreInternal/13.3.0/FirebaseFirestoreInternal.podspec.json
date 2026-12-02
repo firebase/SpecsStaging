@@ -50,6 +50,8 @@
   "exclude_files": [
     "Firestore/core/src/api/input_validation_std.cc",
     "Firestore/core/src/remote/connectivity_monitor_noop.cc",
+    "Firestore/core/src/remote/grpc_tls_credentials_provider_linux.cc",
+    "Firestore/core/src/remote/grpc_tls_credentials_provider_windows.cc",
     "Firestore/core/src/util/filesystem_win.cc",
     "Firestore/core/src/util/hard_assert_stdio.cc",
     "Firestore/core/src/util/log_stdio.cc",
@@ -107,20 +109,23 @@
     "frameworks": [
       "SystemConfiguration",
       "UIKit",
-      "Network"
+      "Network",
+      "Security"
     ]
   },
   "osx": {
     "frameworks": [
       "SystemConfiguration",
-      "Network"
+      "Network",
+      "Security"
     ]
   },
   "tvos": {
     "frameworks": [
       "SystemConfiguration",
       "UIKit",
-      "Network"
+      "Network",
+      "Security"
     ]
   },
   "libraries": "c++",
