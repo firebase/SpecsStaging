@@ -26,19 +26,19 @@
   "frameworks": "StoreKit",
   "dependencies": {
     "GoogleUtilities/AppDelegateSwizzler": [
-      ">= 8.1.3",
+      ">= 8.1.5",
       "< 9.0"
     ],
     "GoogleUtilities/MethodSwizzler": [
-      ">= 8.1.3",
+      ">= 8.1.5",
       "< 9.0"
     ],
     "GoogleUtilities/NSData+zlib": [
-      ">= 8.1.3",
+      ">= 8.1.5",
       "< 9.0"
     ],
     "GoogleUtilities/Network": [
-      ">= 8.1.3",
+      ">= 8.1.5",
       "< 9.0"
     ],
     "nanopb": [
