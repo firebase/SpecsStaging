@@ -40,10 +40,6 @@
     "FirebaseCoreExtension": [
       "~> 13.4.0"
     ],
-    "GTMSessionFetcher/Core": [
-      ">= 4.0",
-      "< 6.0"
-    ],
     "GoogleUtilities/Environment": [
       ">= 8.1.5",
       "< 9.0"
